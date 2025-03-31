@@ -12,7 +12,7 @@
 
 `opcodes.yaml` 和`tbl.txt` 在本仓库中已经给出，它们的内容还需要完善
 
-`unlzsc.bin` ,`974.bin` 和 `974.txt` 是三个示例文件.
+`unlzsc974.bin` ,`974.bin` 和 `974.txt` 是三个示例文件.
 
 ## op.yaml
 
